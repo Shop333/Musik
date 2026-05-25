@@ -1,0 +1,6 @@
+{
+  "name": "Music Generator & Synthesizer",
+  "description": "Generator musik keren dan synthesizer interaktif yang didukung oleh asisten AI untuk menciptakan beat, melodi, dan aransemen instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

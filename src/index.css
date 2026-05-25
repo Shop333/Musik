@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Custom utility for the 16-step music grids in Tailwind CSS v4 */
+@utility grid-cols-16 {
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@utility animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+/* Custom scrollbar sizing with theme colors */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(255, 78, 0, 0.05);
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 78, 0, 0.25);
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 78, 0, 0.45);
+}
+
+/* Custom theme colors of the Immersive UI */
+:root {
+  --color-brand-vibe: #ff4e00;
+  --color-brand-coal: #080808;
+  --color-brand-bone: #E0D8D0;
+  --color-brand-lava: #3a1510;
+}
+
